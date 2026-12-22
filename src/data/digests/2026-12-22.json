@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T14:44:56+08:00",
+  "windowStart": "2026-12-21T05:42:21.000Z",
+  "windowEnd": "2026-12-22T14:44:56+08:00",
+  "thesis": "AI代理评测与基础设施供给继续成为产业主线，同时美国芯片管制和中国PC需求变化带来新的供应链信号。",
+  "status": "published",
+  "items": [
+    {
+      "id": "2026-12-22-us-ai-chip-export-restrictions",
+      "title": "美国国会通过AI芯片出口限制法案，中欧均提出批评",
+      "summary": "BBC报道，美国国会通过一项新的AI芯片出口限制法案，背景涉及英伟达相关争议。中国商务部警告称，若美国继续推进，北京将采取反制措施；欧盟委员会也对法案提出批评。候选摘要没有披露法案具体限制范围、适用芯片或生效时间。",
+      "perspective": "出口管制会通过可获得芯片范围和合规成本影响云服务商、模型公司及芯片供应商；后续关键变量是法案文本、实施规则和中方反制措施。",
+      "detail": {
+        "introduction": "这是一项直接影响AI算力跨境供应的美国立法进展，但现有候选材料不足以确认具体技术门槛。",
+        "facts": [
+          "BBC报道美国国会已通过AI芯片出口限制法案。",
+          "中国商务部警告，若美国继续推进，将采取反制措施；欧盟委员会也批评该法案。",
+          "候选摘要提到英伟达相关争议，但未说明争议事实和法案条款。"
+        ],
+        "background": [
+          "AI芯片出口限制会影响芯片制造商、云计算企业和境外模型训练部署。"
+        ],
+        "significance": [
+          "若法案进入执行阶段，企业可能需要重新评估跨境供货、算力采购和合规审查流程。"
+        ],
+        "analysis": [
+          "编辑判断：真正的产业影响取决于限制对象是先进GPU、整机系统还是特定国家与用途；仅凭“通过法案”尚不能判断供给冲击幅度。"
+        ],
+        "reactions": [
+          "中国商务部和欧盟委员会已表达反对或批评立场。"
+        ],
+        "uncertainties": [
+          "候选材料没有提供法案名称、投票结果、限制清单、生效时间或美国行政部门后续安排。"
+        ],
+        "watch": [
+          "核对正式法案文本及实施日期；观察美国商务部是否发布新的芯片出口规则，以及中方是否公布具体反制措施。"
+        ]
+      },
+      "importance": "重大",
+      "category": "宏观国际",
+      "kind": "事实",
+      "publishedAt": "2026-12-22T06:38:41+00:00",
+      "tags": [
+        "AI芯片",
+        "出口管制",
+        "供应链",
+        "美国国会"
+      ],
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "kind": "媒体"
+        }
+      ],
+      "score": {
+        "impact": 88,
+        "relevance": 90,
+        "novelty": 82,
+        "reliability": 72,
+        "convergence": 35,
+        "feedback": 50,
+        "total": 77.5
+      },
+      "collectedAt": "2026-12-22T14:44:56+08:00"
+    },
+    {
+      "id": "2026-12-22-omdia-china-pc-market",
+      "title": "中国PC市场三季度下滑，苹果Mac出货量逆势增长77%",
+      "summary": "IT之家援引Omdia报告称，2026年第三季度中国大陆PC出货量同比下降9%，台式机和笔记本均降至更低水平，平板电脑出货量同比下降26%。报告还称，苹果Mac出货量同比增长77%并进入前三；Omdia预计2027年PC和​​平板出货量仍将下降。",
+      "perspective": "需求收缩与存储成本上升同时挤压入门级和中小企业市场，而苹果的增长显示高端、特定新品或品牌渠道可能暂时避开部分压力；可观察厂商份额与内存价格。",
+      "detail": {
+        "introduction": "Omdia对中国大陆个人计算设备市场的统计显示，整体需求走弱，但厂商表现出现明显分化。",
+        "facts": [
+          "报告称2026年第三季度中国大陆PC出货量同比下降9%，平板电脑下降26%。",
+          "报告称苹果Mac出货量同比增长77%，进入中国大陆PC出货量前三。",
+          "Omdia预计2027年中国大陆PC出货量下降14%，平板电脑下降6%。",
+          "IT之家转述的分析将补贴退出及DRAM、NAND成本压力列为需求承压因素。"
+        ],
+        "background": [
+          "PC和平板厂商同时受到终端需求、政府补贴变化与存储器价格波动影响。"
+        ],
+        "significance": [
+          "市场总量下滑会增加厂商争夺高端用户、公共部门和企业采购的压力，并可能改变零部件备货节奏。"
+        ],
+        "analysis": [
+          "编辑判断：苹果的增长不能直接代表中国PC市场复苏，更可能反映厂商、产品结构和价格带之间的差异。"
+        ],
+        "uncertainties": [
+          "候选材料未提供Omdia原始报告链接，也未披露苹果增长的绝对出货量和完整厂商排名。"
+        ],
+        "watch": [
+          "观察Omdia下一季度份额数据、DRAM/NAND价格及补贴政策变化，验证需求收缩是否延续。"
+        ]
+      },
+      "importance": "值得关注",
+      "category": "商业",
+      "kind": "事实",
+      "publishedAt": "2026-12-22T06:14:40+00:00",
+      "tags": [
+        "PC市场",
+        "苹果Mac",
+        "存储芯片",
+        "中国市场"
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/045/580.htm",
+          "kind": "媒体"
+        }
+      ],
+      "score": {
+        "impact": 76,
+        "relevance": 82,
+        "novelty": 78,
+        "reliability": 62,
+        "convergence": 25,
+        "feedback": 50,
+        "total": 68.5
+      },
+      "collectedAt": "2026-12-22T14:44:56+08:00"
+    },
+    {
+      "id": "2026-12-22-aws-claude-5-6",
+      "title": "AWS宣布在其平台提供Claude Opus 5.6与Sonnet 5.6",
+      "summary": "AWS宣布在Amazon Bedrock及AWS上的Claude Platform提供Claude Opus 5.6和Claude Sonnet 5.6。AWS称，Opus 5.6面向复杂编程和专业工作，Sonnet 5.6面向编程、智能体和知识工作，并提供IAM访问控制与CloudTrail活动记录等管理工具。",
+      "perspective": "模型能力升级若通过云平台直接分发，企业采用门槛主要转向权限治理、调用审计和成本控制；IAM与CloudTrail使评估重点从单次演示延伸到生产环境的可追溯性。",
+      "detail": {
+        "introduction": "AWS把Anthropic新模型接入其托管平台，并同时强调企业级访问与审计能力。",
+        "facts": [
+          "AWS宣布提供Claude Opus 5.6和Claude Sonnet 5.6。",
+          "Opus 5.6被AWS定位为面向复杂编程和专业工作的模型，Sonnet 5.6面向编程、智能体和知识工作。",
+          "AWS称其平台提供IAM权限管理和CloudTrail活动记录。"
+        ],
+        "background": [
+          "Bedrock将第三方基础模型纳入统一的云服务、权限和日志体系。"
+        ],
+        "significance": [
+          "对企业用户而言，模型可用性与身份管理、调用留痕和内部治理可以在同一云平台中衔接。"
+        ],
+        "analysis": [
+          "编辑判断：候选材料没有独立基准或价格信息，因此目前只能确认产品上线与治理工具，不宜据此判断模型性能领先。"
+        ],
+        "uncertainties": [
+          "模型实际性能、定价、区域可用性及与旧版本的差异未在候选摘要中披露。"
+        ],
+        "watch": [
+          "核对Bedrock模型目录、区域可用性和价格页面，并观察企业是否将新模型用于持续运行的编程或智能体工作流。"
+        ]
+      },
+      "importance": "值得关注",
+      "category": "AI",
+      "kind": "事实",
+      "publishedAt": "2026-12-21T19:58:28+00:00",
+      "tags": [
+        "Claude",
+        "Amazon Bedrock",
+        "AI智能体",
+        "企业治理"
+      ],
+      "sources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+          "kind": "官方"
+        }
+      ],
+      "score": {
+        "impact": 72,
+        "relevance": 86,
+        "novelty": 76,
+        "reliability": 78,
+        "convergence": 30,
+        "feedback": 50,
+        "total": 71.8
+      },
+      "collectedAt": "2026-12-22T14:44:56+08:00"
+    },
+    {
+      "id": "2026-12-22-llm-judge-human-calibration",
+      "title": "AWS介绍用人类专家数据校准LLM评审器的方法",
+      "summary": "AWS介绍了一种为LLM评审器校准人类专家的方法：先生成包含专家判断的数据集，再用于评估和改进由大语言模型承担的自动评分。AWS称，LLM评审器可持续检查智能体交互，但这类判断需要结合查询意图与上下文，不能只依赖简单、确定性的规则。",
+      "perspective": "机制重点是把人工评审从逐条检查转为生成校准样本；影响对象是运行大量智能体调用的团队，核心可观察变量是模型评分与专家评分的一致性及其漂移。",
+      "detail": {
+        "introduction": "AWS的文章聚焦智能体评估中的一个基础问题：如何让自动评审更接近人类专家判断。",
+        "facts": [
+          "LLM评审器用于检查并评分非确定性系统的回答或行动。",
+          "AWS介绍使用人类专家生成数据集，以校准LLM评审器。",
+          "该方法面向需要持续评估大量智能体交互的团队。"
+        ],
+        "background": [
+          "智能体输出涉及准确性、语气、意图和上下文，单纯规则难以覆盖这些判断。"
+        ],
+        "significance": [
+          "校准数据可以把人工经验转化为可重复的评测基准，降低大规模人工逐条审查的压力。"
+        ],
+        "analysis": [
+          "编辑判断：该方法的价值不在于取消人工，而在于建立专家样本、自动评分和抽样复核之间的闭环。"
+        ],
+        "uncertainties": [
+          "候选摘要未披露校准数据规模、评分一致性提升幅度或适用任务边界。"
+        ],
+        "watch": [
+          "观察后续评测中专家与LLM评分的一致性、不同任务上的误差，以及校准数据随模型和业务变化的更新频率。"
+        ]
+      },
+      "importance": "值得关注",
+      "category": "AI",
+      "kind": "事实",
+      "publishedAt": "2026-12-21T21:20:55+00:00",
+      "tags": [
+        "LLM评测",
+        "AI智能体",
+        "人类反馈",
+        "模型治理"
+      ],
+      "sources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+          "kind": "官方"
+        }
+      ],
+      "score": {
+        "impact": 65,
+        "relevance": 84,
+        "novelty": 75,
+        "reliability": 78,
+        "convergence": 30,
+        "feedback": 50,
+        "total": 69.1
+      },
+      "collectedAt": "2026-12-22T14:44:56+08:00"
+    }
+  ],
+  "quality": {
+    "sourcesChecked": 22,
+    "sourcesHealthy": 20,
+    "rawSignals": 189,
+    "afterDeduplication": 4,
+    "linksVerified": 4,
+    "notes": [
+      "RSS 候选池包含 14 个具体内容页；入选链接均来自本次采集，不允许模型虚构网址。",
+      "RSS 20/22 个订阅源可用，共采集 189 条候选。",
+      "已依据历史日报 ID、标题和摘要做跨期去重；正式发布前由独立脚本逐个请求入选链接。",
+      "候选池中部分报道仅提供标题或截断摘要，未将未披露的法案细节、市场预测或公司宣传写成事实。",
+      "本期未发现与历史列表直接重复的事件；来源链接均逐字保留自候选。"
+    ]
+  }
+}
