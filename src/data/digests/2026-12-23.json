@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T14:01:47+08:00",
+  "windowStart": "2026-12-22T06:44:56.000Z",
+  "windowEnd": "2026-12-23T14:01:47+08:00",
+  "thesis": "今日信号集中在智能体生产化：企业开始用真实运行轨迹优化代理，防御系统也转向识别连续攻击行为；航天领域则出现可复用火箭回收能力的新进展。",
+  "status": "published",
+  "items": [
+    {
+      "id": "2026-12-23-zuora-agentic-rl-production-traces",
+      "title": "Zuora用生产轨迹优化工具型智能体，尝试将代理训练接入真实业务",
+      "summary": "Zuora表示，其值班工程师使用AI智能体排查数千个客户租户的遥测异常，并以事件召回率为核心目标。公司已在生产环境使用Claude Sonnet 4.5，随后尝试让同一智能体运行于开放权重模型Qwen3.6-27B，并利用生产轨迹改进多轮、工具调用任务，而不依赖人工标注数据。",
+      "perspective": "这显示智能体优化的关键变量正从静态基准转向真实任务轨迹；影响对象是需要可定制模型、可控成本和持续评估的企业AI团队，后续应看离线训练是否真正改善线上召回率。",
+      "detail": {
+        "introduction": "该案例关注的不是发布新模型，而是如何把企业智能体在生产环境中的行为记录转化为训练信号。",
+        "facts": [
+          "Zuora称其智能体用于跨数千个客户租户的遥测异常排查，并由值班工程师使用。",
+          "公司表示生产环境采用Claude Sonnet 4.5，并尝试迁移到Qwen3.6-27B，以满足模型定制需求。",
+          "候选材料称，该过程面向多轮工具调用任务，且不依赖人工标注数据。"
+        ],
+        "background": [
+          "工具型智能体的效果取决于连续决策、工具调用和最终任务完成，而不只是单轮回答质量。"
+        ],
+        "significance": [
+          "如果生产轨迹能持续改善代理，企业可减少对通用闭源模型的完全依赖，并把业务数据转化为模型适配资产。"
+        ],
+        "analysis": [
+          "编辑判断：这种方法的核心机制是用真实失败路径提供比静态问答更贴近部署的优化信号，但也会把遥测质量、奖励设计和数据治理引入模型效果。"
+        ],
+        "reactions": [
+          "候选材料主要呈现AWS对Zuora方案的技术介绍，未提供独立第三方评估。"
+        ],
+        "uncertainties": [
+          "候选摘要未给出迁移后的召回率、成本变化、训练规模或长期线上对照结果。"
+        ],
+        "watch": [
+          "比较Qwen3.6-27B与Claude Sonnet 4.5在同一遥测任务上的事件召回率、误报率和单位任务成本。"
+        ]
+      },
+      "importance": "值得关注",
+      "category": "AI",
+      "kind": "事实",
+      "publishedAt": "2026-12-22T23:26:22+00:00",
+      "tags": [
+        "智能体",
+        "强化学习",
+        "企业AI",
+        "模型定制"
+      ],
+      "sources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "kind": "官方"
+        }
+      ],
+      "score": {
+        "impact": 78,
+        "relevance": 91,
+        "novelty": 82,
+        "reliability": 72,
+        "convergence": 35,
+        "feedback": 50,
+        "total": 74.8
+      },
+      "collectedAt": "2026-12-23T14:01:47+08:00"
+    },
+    {
+      "id": "2026-12-23-cloudflare-autonomous-waf",
+      "title": "Cloudflare推出自主式WAF，开始针对攻击链而非单次请求识别威胁",
+      "summary": "Cloudflare介绍Autonomous WAF，称传统Web应用防火墙主要判断单个请求是否匹配SQL注入、路径遍历或已知漏洞特征。公司表示，近期观察到更多来自ARTEX等智能体攻击框架的攻击，因此其新方案试图分析请求之间的模式，以识别更难由单次签名捕捉的攻击行为。",
+      "perspective": "防护重点从“这一个请求像不像攻击”转向“这一组行为是否形成攻击链”，直接影响云平台、安全运营团队和应用开发者；可观察变量是误报率、漏报率及对新型自动化攻击的响应时间。",
+      "detail": {
+        "introduction": "Cloudflare把智能体化攻击视为传统基于规则WAF的适应性挑战，并据此介绍新的防护方向。",
+        "facts": [
+          "Cloudflare称传统WAF擅长识别单次请求中的攻击签名。",
+          "公司表示，近几周观察到更多来自ARTEX等智能体攻击框架的攻击。",
+          "候选材料称Autonomous WAF关注请求之间的模式，而非只判断单一请求。"
+        ],
+        "background": [
+          "基于签名的防火墙适合已知模式，但连续探测、低速试探和多步骤攻击可能分散在多个请求中。"
+        ],
+        "significance": [
+          "若能在不显著增加误报的情况下识别行为链，防护能力将更接近攻击者的自动化方式。"
+        ],
+        "analysis": [
+          "编辑判断：此类系统的技术难点在于跨请求状态、实时推理成本和可解释封禁；它可能提升检测能力，也可能增加正常复杂业务被误伤的风险。"
+        ],
+        "reactions": [
+          "目前候选材料只包含Cloudflare自身说明，未提供独立测试或客户结果。"
+        ],
+        "uncertainties": [
+          "未披露检测准确率、部署范围、模型是否自动执行封禁，以及与现有Managed Rules的具体边界。"
+        ],
+        "watch": [
+          "关注公开的漏报率、误报率、平均检测延迟，以及对ARTEX类攻击的实际拦截案例。"
+        ]
+      },
+      "importance": "值得关注",
+      "category": "科技",
+      "kind": "事实",
+      "publishedAt": "2026-12-22T20:50:57+00:00",
+      "tags": [
+        "网络安全",
+        "WAF",
+        "智能体攻击",
+        "云基础设施"
+      ],
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "kind": "官方"
+        }
+      ],
+      "score": {
+        "impact": 80,
+        "relevance": 88,
+        "novelty": 84,
+        "reliability": 70,
+        "convergence": 35,
+        "feedback": 50,
+        "total": 74.4
+      },
+      "collectedAt": "2026-12-23T14:01:47+08:00"
+    },
+    {
+      "id": "2026-12-23-starship-caught-by-launch-tower",
+      "title": "SpaceX完成星舰返回并由发射塔机械臂接住，展示全复用火箭回收路径",
+      "summary": "Ars Technica报道，SpaceX的星舰在高速再入大气层后飞越墨西哥北部、得州南部和墨西哥湾，并于当地周二由发射塔上的机械臂捕获返回的飞船。报道将这次飞行视为长期追求的全可重复使用火箭能力的一次实现；候选摘要未提供后续检查结果或商业运营时间表。",
+      "perspective": "若这一回收流程能重复，发射经济性将由“降低单次制造成本”进一步转向“提高飞行器周转率”；影响对象包括商业发射、卫星部署和重型航天竞争，关键变量是复飞间隔与维修成本。",
+      "detail": {
+        "introduction": "此次事件的核心是星舰完成再入和返回，并由发射塔机械臂执行捕获，而不是传统着陆方式。",
+        "facts": [
+          "报道描述星舰完成高超声速再入，并返回其发射基地附近区域。",
+          "发射塔上的机械臂在当地时间周二捕获了返回的星舰。",
+          "候选摘要称飞船尺寸接近商用客机，并将其视为全可复用火箭目标的重要进展。"
+        ],
+        "background": [
+          "可重复使用的关键不只在于回收，还包括飞行后检查、维修和快速再次发射。"
+        ],
+        "significance": [
+          "成功捕获可能减少着陆系统和地面回收流程的复杂度，并为更高频率的重型发射提供技术路径。"
+        ],
+        "analysis": [
+          "编辑判断：单次成功不能等同于成熟运力；真正改变产业成本曲线的证据将是多次连续复飞、可预测维护和稳定的有效载荷服务。"
+        ],
+        "reactions": [
+          "候选材料未提供监管机构、客户或竞争对手的独立反应。"
+        ],
+        "uncertainties": [
+          "未说明本次飞行的完整任务参数、飞行器损耗、检查结果及下一次复飞安排。"
+        ],
+        "watch": [
+          "观察星舰后续是否完成检查并再次飞行，以及两次任务之间的周转时间、维修工作量和有效载荷表现。"
+        ]
+      },
+      "importance": "重大",
+      "category": "科技",
+      "kind": "事实",
+      "publishedAt": "2026-12-22T22:30:19+00:00",
+      "tags": [
+        "航天",
+        "SpaceX",
+        "星舰",
+        "可重复使用火箭"
+      ],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+          "kind": "媒体"
+        }
+      ],
+      "score": {
+        "impact": 90,
+        "relevance": 82,
+        "novelty": 92,
+        "reliability": 68,
+        "convergence": 35,
+        "feedback": 50,
+        "total": 76.3
+      },
+      "collectedAt": "2026-12-23T14:01:47+08:00"
+    }
+  ],
+  "quality": {
+    "sourcesChecked": 22,
+    "sourcesHealthy": 19,
+    "rawSignals": 179,
+    "afterDeduplication": 3,
+    "linksVerified": 3,
+    "notes": [
+      "RSS 候选池包含 14 个具体内容页；入选链接均来自本次采集，不允许模型虚构网址。",
+      "RSS 19/22 个订阅源可用，共采集 179 条候选。",
+      "已依据历史日报 ID、标题和摘要做跨期去重；正式发布前由独立脚本逐个请求入选链接。",
+      "本期依据候选 RSS 整理，未对摘要之外的细节作扩展核验。",
+      "Zuora 与 Cloudflare 材料主要来自主体技术博客，相关性能和动机均按主体表述处理。",
+      "未发现与历史列表直接重复的事件。"
+    ]
+  }
+}
