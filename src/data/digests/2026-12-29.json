@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T15:09:51+08:00",
+  "windowStart": "2026-12-28T06:37:51.000Z",
+  "windowEnd": "2026-12-29T15:09:51+08:00",
+  "thesis": "企业级 AI 正从模型试用转向可控的智能体运行、内部办公部署与基础设施重构，同时电力需求增长继续检验能源政策的实际效果。",
+  "status": "published",
+  "items": [
+    {
+      "id": "2026-12-29-bedrock-managed-agents-openai",
+      "title": "AWS预览托管式 OpenAI 智能体，接管运行循环与会话状态",
+      "summary": "AWS推出 Amazon Bedrock Managed Agents for OpenAI 预览版，称企业可用 OpenAI 模型构建并运行有状态、长时间执行的智能体。该服务把推理和会话状态留在 Bedrock，工具执行仍在客户控制的计算环境中，并沿用现有身份与权限。",
+      "perspective": "智能体平台的竞争从模型调用转向运行时治理：企业可减少自建循环、代码执行环境和会话存储的工作，但工具权限与执行安全仍由客户承担。",
+      "detail": {
+        "introduction": "AWS此次更新聚焦智能体的托管运行层，而不是单独发布新模型。",
+        "facts": [
+          "AWS称，Managed Agents for OpenAI提供智能体循环和会话状态管理，支持有状态、长时间运行的任务。",
+          "推理与会话状态在Amazon Bedrock中处理，工具执行保留在客户控制的计算环境；现有身份和权限可继续使用。"
+        ],
+        "background": [
+          "自建智能体通常需要维护循环、代码运行环境、会话存储和权限集成。"
+        ],
+        "significance": [
+          "开发团队可能减少运行时基础设施工作，安全团队则仍需审查工具调用和执行环境。"
+        ],
+        "analysis": [
+          "编辑判断：把托管状态与客户侧执行分离，有利于在统一云平台管理模型调用，同时保留对企业数据和工具的控制。"
+        ],
+        "reactions": [
+          "目前候选材料未提供客户采用规模或第三方评价。"
+        ],
+        "uncertainties": [
+          "该功能处于预览阶段，价格、可用区域、性能和正式版承诺尚不清楚。"
+        ],
+        "watch": [
+          "观察正式发布时的区域、计费、支持模型和权限审计能力。"
+        ]
+      },
+      "importance": "值得关注",
+      "category": "AI",
+      "kind": "事实",
+      "publishedAt": "2026-12-28T17:08:11+00:00",
+      "tags": [
+        "智能体",
+        "Amazon Bedrock",
+        "OpenAI",
+        "云服务"
+      ],
+      "sources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "kind": "官方"
+        }
+      ],
+      "score": {
+        "impact": 78,
+        "relevance": 90,
+        "novelty": 78,
+        "reliability": 92,
+        "convergence": 45,
+        "feedback": 50,
+        "total": 79.1
+      },
+      "collectedAt": "2026-12-29T15:09:51+08:00"
+    },
+    {
+      "id": "2026-12-29-samsung-spica-office-agent",
+      "title": "三星在设备体验部门部署办公 AI 智能体“角宿一”",
+      "summary": "据韩媒报道，三星电子已在设备体验（DX）部门部署办公 AI 智能体“角宿一”（Spica），用自然语言处理资料收集、分析等重复工作。系统由处理本地文件的桌面应用和支持网页办公的浏览器扩展组成，三星将依据使用情况评估是否扩展到半导体等部门。",
+      "perspective": "这显示企业内部智能体正从编程辅助扩展到文件与网页工作流；能否扩大部署，取决于本地数据权限、实际使用率和重复任务节省的时间。",
+      "detail": {
+        "introduction": "三星此次部署面向员工日常办公流程，重点不是对外销售的新产品。",
+        "facts": [
+          "IT之家援引韩媒称，三星已在DX部门引入Spica，员工可用自然语言要求其完成资料收集和分析等重复劳动。",
+          "系统包含处理PC本地文件的桌面应用及支持网页办公的浏览器扩展；三星此前也向员工开放多种外部生成式AI产品。"
+        ],
+        "background": [
+          "三星此前已有自研Gauss和编程AI，Spica被报道为其首次引入的办公AI智能体。"
+        ],
+        "significance": [
+          "若扩展至半导体等部门，部署范围将从办公场景进入更敏感的研发和业务数据环境。"
+        ],
+        "analysis": [
+          "编辑判断：本地文件与浏览器双入口扩大了可自动化任务范围，也使身份、数据边界和操作留痕成为规模化部署的关键。"
+        ],
+        "reactions": [
+          "三星方面据报道将依据使用情况评估扩展范围。"
+        ],
+        "uncertainties": [
+          "候选材料未披露活跃用户、节省工时、错误率、数据隔离方式或是否已获员工普遍采用。"
+        ],
+        "watch": [
+          "观察三星是否公布跨部门扩展、使用频率、任务完成质量及权限审计结果。"
+        ]
+      },
+      "importance": "值得关注",
+      "category": "AI",
+      "kind": "事实",
+      "publishedAt": "2026-12-29T06:55:43+00:00",
+      "tags": [
+        "企业AI",
+        "智能体",
+        "三星",
+        "办公自动化"
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/099.htm",
+          "kind": "媒体"
+        }
+      ],
+      "score": {
+        "impact": 72,
+        "relevance": 86,
+        "novelty": 82,
+        "reliability": 70,
+        "convergence": 35,
+        "feedback": 50,
+        "total": 71.3
+      },
+      "collectedAt": "2026-12-29T15:09:51+08:00"
+    },
+    {
+      "id": "2026-12-29-github-dns-rearchitecture",
+      "title": "GitHub重构 DNS 架构，目标是简化故障定位并提高韧性",
+      "summary": "GitHub介绍其 DNS 架构重构：过去一次内部 DNS 查询失败，可能源于解析器、权威 DNS 服务器或记录同步系统，导致根因定位和恢复复杂。随着基础设施从少量裸机数据中心扩展到 Azure，GitHub称需要建设更简单、更具韧性的 DNS 栈。",
+      "perspective": "DNS 是平台可用性的隐性底座；减少故障来源之间的耦合，直接影响开发者访问、发布和企业服务的恢复时间，而不只是网络团队的维护成本。",
+      "detail": {
+        "introduction": "GitHub把此次工程工作放在基础设施规模扩张后的故障诊断问题上。",
+        "facts": [
+          "GitHub称，内部DNS查询失败时，多个组件都可能造成相似症状，增加了定位和恢复难度。",
+          "其基础设施已从少量裸机数据中心扩展到Azure，官方文章将重构目标概括为更简单、更具韧性的系统。"
+        ],
+        "background": [
+          "DNS解析、权威服务和记录同步共同决定平台请求能否找到正确服务入口。"
+        ],
+        "significance": [
+          "对GitHub用户而言，DNS故障可能影响代码访问、协作和自动化流程；对平台团队而言，关键指标是诊断与恢复速度。"
+        ],
+        "analysis": [
+          "编辑判断：规模扩张不仅增加容量需求，也会放大控制面和同步链路的故障排查成本。"
+        ],
+        "reactions": [
+          "候选材料未提供外部机构或用户对该重构的评价。"
+        ],
+        "uncertainties": [
+          "摘要未说明具体拓扑、迁移步骤、故障率变化或服务等级指标。"
+        ],
+        "watch": [
+          "观察GitHub后续是否披露DNS可用性、平均恢复时间及迁移后的故障复盘。"
+        ]
+      },
+      "importance": "值得关注",
+      "category": "科技",
+      "kind": "事实",
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "tags": [
+        "GitHub",
+        "DNS",
+        "云基础设施",
+        "可靠性"
+      ],
+      "sources": [
+        {
+          "name": "The GitHub Blog",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+          "kind": "官方"
+        }
+      ],
+      "score": {
+        "impact": 68,
+        "relevance": 82,
+        "novelty": 70,
+        "reliability": 90,
+        "convergence": 40,
+        "feedback": 50,
+        "total": 72.4
+      },
+      "collectedAt": "2026-12-29T15:09:51+08:00"
+    },
+    {
+      "id": "2026-12-29-us-power-demand-coal",
+      "title": "美国电力需求增长，但煤电未明显成为新增需求的主要支撑",
+      "summary": "Ars Technica援引美国能源信息署最新电网报告称，截至2026年10月，美国电力使用量同比增长3%，新增需求由多种发电来源共同满足。报道指出，这一数据与特朗普政府推动煤电的政策承诺并不一致，煤炭在新增供电中的作用有限。",
+      "perspective": "电力需求上升会同时影响数据中心、制造业和能源投资；真正可观察的变量不是政策口号，而是各电源发电量、装机与电网接入速度。",
+      "detail": {
+        "introduction": "美国电力消费增长正在检验不同发电政策能否转化为实际供给。",
+        "facts": [
+          "候选材料称，美国能源信息署报告覆盖截至2026年10月的数据，电力使用量较上年同期增长3%。",
+          "新增需求由多种发电来源共同满足；报道认为煤电并未按政府承诺成为主要增量来源。"
+        ],
+        "background": [
+          "电力需求增长通常需要新增发电、输电或更高利用率共同支撑，能源结构会影响成本与排放。"
+        ],
+        "significance": [
+          "数据中心和工业用户关心的是可获得电量、并网速度与价格，而非单一电源的政策表态。"
+        ],
+        "analysis": [
+          "编辑判断：若需求继续增长而煤电贡献有限，新增投资和电网扩容可能更多取决于其他电源及输电建设。"
+        ],
+        "reactions": [
+          "候选材料未提供美国政府、电力公司或煤炭行业的回应。"
+        ],
+        "uncertainties": [
+          "摘要未给出各电源的具体增减量、价格变化及报告完整预测。"
+        ],
+        "watch": [
+          "观察能源信息署后续年度数据中的煤电份额、总发电量、天然气与可再生能源增量，以及电网新增容量。"
+        ]
+      },
+      "importance": "值得关注",
+      "category": "宏观国际",
+      "kind": "事实",
+      "publishedAt": "2026-12-28T21:06:04+00:00",
+      "tags": [
+        "美国电力",
+        "煤电",
+        "能源",
+        "电网"
+      ],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "kind": "媒体"
+        }
+      ],
+      "score": {
+        "impact": 76,
+        "relevance": 78,
+        "novelty": 68,
+        "reliability": 76,
+        "convergence": 35,
+        "feedback": 50,
+        "total": 70.3
+      },
+      "collectedAt": "2026-12-29T15:09:51+08:00"
+    }
+  ],
+  "quality": {
+    "sourcesChecked": 22,
+    "sourcesHealthy": 18,
+    "rawSignals": 169,
+    "afterDeduplication": 4,
+    "linksVerified": 4,
+    "notes": [
+      "RSS 候选池包含 14 个具体内容页；入选链接均来自本次采集，不允许模型虚构网址。",
+      "RSS 18/22 个订阅源可用，共采集 169 条候选。",
+      "已依据历史日报 ID、标题和摘要做跨期去重；正式发布前由独立脚本逐个请求入选链接。",
+      "本期候选以官方技术博客和专业媒体为主；三星办公智能体、美国煤电数据等部分信息依赖媒体或主体披露，未作超出摘要的延伸判断。",
+      "已排除无明确产业信息的观点与发现类候选，并与历史列表去重。"
+    ]
+  }
+}
